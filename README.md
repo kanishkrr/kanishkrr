@@ -2,7 +2,7 @@
 
 I'm Kanishk, an undergraduate Computer Science and Mathematics student at Rutgers University, graduating in 2028.
 
-I'm a Software Engineer Intern at the RUSA Allocations Board where I work on funding models. Outside of school, I run an A/V production company and build internal tools to streamline operations.
+I'm currently a Software Engineer Intern at the RUSA Allocations Board where I work on funding models. Outside of school, I run an A/V production company and build internal tools to streamline operations.
 
 My technical interests include machine learning, data engineering, and backend systems.
 
