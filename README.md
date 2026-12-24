@@ -4,7 +4,7 @@ I'm Kanishk, an undergraduate Computer Science and Mathematics student at Rutger
 
 I'm currently a Software Engineer Intern at the RUSA Allocations Board. 
 
-Outside of programming, I enjoy DJing, pickleball, hiking, and entrepreneurship.
+Outside of programming, I enjoy music production, pickleball, hiking, and entrepreneurship.
 
 Reach me anytime at [kanishk.ragimanu1@gmail.com](mailto:kanishk.ragimanu1@gmail.com).
 
